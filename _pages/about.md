@@ -16,7 +16,7 @@ I earned my PhD in Transportation Engineering from the University of Washington 
 
 My research leverages probabilistic modeling, kernel methods, and representation learning to extract insights from high-dimensional mobility and urban data, with an emphasis on uncertainty quantification, bias mitigation, and interpretability. I use this methodological toolkit to learn models of behavior, primarily in travel and transportation contexts. For a full overview of research directions and open positions, visit the [BMLS Lab website](https://ekinugurel.github.io/bmls-lab/).
 
-I am **recruiting fully-funded PhD students for Spring 2027**. Strong backgrounds in ML, statistics, or transportation/systems engineering welcome.
+For current funded PhD openings and how to apply, see the [BMLS Lab’s Join section](https://ekinugurel.github.io/bmls-lab/#join).
 
 *Email:* eugurel@Central.UH.EDU
 
